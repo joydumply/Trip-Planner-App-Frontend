@@ -2,6 +2,7 @@ import './App.css';
 import { Header } from './components/Header';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import Trips from './pages/Trips';
 
 function App() {
 	return (
@@ -15,7 +16,7 @@ function App() {
 						/>
 						<Route
 							path="/trips"
-							element={<h1>Trips Page</h1>}
+							element={<Trips />}
 						/>
 						<Route
 							path="/about"

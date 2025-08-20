@@ -1,7 +1,7 @@
-import axios from 'axios';
+import axios, {type AxiosInstance} from 'axios';
 
-const apiClient = axios.create({
-	baseURL: 'http://localhost:3000/api',
+const apiClient: AxiosInstance = axios.create({
+    baseURL: 'http://localhost:3000/',
 });
 
 export default apiClient;
